@@ -8,110 +8,138 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<header>
-    <nav>
-        <strong>My Portfolio</strong>
-        <div>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-            <button id="theme" type="button" aria-pressed="false">
-                Dark mode
-            </button>
-        </div>
-    </nav>
-</header>
+    <header>
+        <nav>
+            <strong>My Portfolio</strong>
+            <div>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <button id="theme" type="button" aria-pressed="false">
+                    Dark mode
+                </button>
+            </div>
+        </nav>
+    </header>
 
-<main>
-    <section class="hero">
-        <p>WELCOME TO MY PORTFOLIO</p>
-        <h1>Hi, I'm Paarkavidevi Chandran</h1>
-        <p>Implementation Consultant | Web Development Student</p>
-        <a class="cta" href="#projects">Explore my projects</a>
-    </section>
+    <main>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am an implementation consultant and a web development
-            student. I enjoy learning technology, solving problems
-            and creating user-friendly websites using HTML, CSS
-            and JavaScript.
-        </p>
+        <!-- Home Section -->
+        <section class="hero">
+            <p>WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm Paarkavidevi Chandran</h1>
+            <p>Implementation Consultant | Web Development Student</p>
+            <a class="cta" href="#projects">Explore my projects</a>
+        </section>
 
-        <h3>My Skills</h3>
-        <div class="skills">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Bootstrap</span>
-            <span>SQL</span>
-            <span>GitHub</span>
-        </div>
-    </section>
+        <!-- About Me Section -->
+        <section id="about">
+            <h2>About Me</h2>
 
-    <section id="projects">
-        <h2>Course Projects</h2>
+            <p>
+                I am an implementation consultant and a web
+                development student. I enjoy learning technology,
+                solving problems and creating user-friendly
+                websites using HTML, CSS and JavaScript.
+            </p>
 
-        <div class="projects">
-            <article>
-                <h3>Academy Cinemas</h3>
-                <p>A cinema website using Bootstrap components
-                and responsive layouts.</p>
-            </article>
+            <h3>My Skills</h3>
 
-            <article>
-                <h3>CSS Effects</h3>
-                <p>Custom typography, image transformations
-                and hover effects.</p>
-            </article>
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Bootstrap</span>
+                <span>SQL</span>
+                <span>GitHub</span>
+            </div>
+        </section>
 
-            <article>
-                <h3>Portfolio Website</h3>
-                <p>A responsive website featuring HTML, CSS
-                and interactive JavaScript.</p>
-            </article>
+        <!-- Course Projects Section -->
+        <section id="projects">
+            <h2>Course Projects</h2>
 
-            <article>
-                <h3>JavaScript Projects</h3>
-                <p>
-                    A collection of JavaScript projects, assignments
-                    and coding exercises completed at Academy of
-                    Learning Career College.
-                </p>
-                <a href="https://github.com/YOUR-USERNAME/JavaScript-Projects"
-                   target="_blank" rel="noopener noreferrer">
-                    View JavaScript Projects and README
+            <div class="projects">
+
+                <article>
+                    <h3>Academy Cinemas</h3>
+                    <p>
+                        A cinema website using Bootstrap
+                        components and responsive layouts.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>CSS Effects</h3>
+                    <p>
+                        Custom typography, image transformations
+                        and hover effects.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        A responsive website featuring HTML,
+                        CSS and interactive JavaScript.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>JavaScript Projects</h3>
+                    <p>
+                        A collection of JavaScript projects,
+                        assignments, coding exercises and challenges
+                        completed at Academy of Learning Career College.
+                    </p>
+
+                    <a href="https://github.com/paarkavidevi/JavaScript-Projects"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View JavaScript Projects and README
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <p>
+                Thank you for visiting my portfolio.
+                You can explore my coursework, coding projects
+                and learning progress through my GitHub repositories.
+            </p>
+
+            <p>
+                <a href="https://github.com/paarkavidevi"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My GitHub Profile
                 </a>
-            </article>
-        </div>
-    </section>
+            </p>
 
-    <section id="contact">
-        <h2>Contact</h2>
+            <button id="message" type="button">
+                Say hello
+            </button>
+
+            <p id="response" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
         <p>
-            Thank you for visiting my portfolio.
-            You can explore my coursework and coding projects
-            through my GitHub repositories.
+            &copy; <span id="year">2026</span>
+            Paarkavidevi Chandran. All rights reserved.
         </p>
-
-        <p>
-            <a href="https://github.com/YOUR-USERNAME"
-               target="_blank" rel="noopener noreferrer">
-                Visit My GitHub Profile
-            </a>
-        </p>
-
-        <button id="message" type="button">Say hello</button>
-        <p id="response" aria-live="polite"></p>
-    </section>
-</main>
-
-<footer>
-    <p>&copy; <span id="year">2026</span> Paarkavidevi Chandran</p>
-</footer>
+    </footer>
 
 </body>
 </html>
